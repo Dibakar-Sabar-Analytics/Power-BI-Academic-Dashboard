@@ -18,14 +18,14 @@ This project explores the relationship between students' social media habits, ac
 ### 1. Executive Overview
 ![Executive Overview](Screenshots/Executive%20Overview.png)
 
-### 2. Monthly Trend
-![Monthly Trend](Screenshots/Monthly%20Trend.png)
+### 2. Academic Impact
+![Academic Impact](Screenshots/Academic%20Impact.png)
 
 ### 3. Mental Health & Lifestyle
 ![Mental Health & Lifestyle](Screenshots/Mental%20Health%20%26%20Lifestyle.png)
 
-### 4. Academic Impact
-![Academic Impact](Screenshots/Academic%20Impact.png)
+### 4. Monthly Trend
+![Monthly Trend](Screenshots/Monthly%20Trend.png)
 
 ### 5. Relationships and Conflicts
 ![Relationships and Conflicts](Screenshots/Relationships%20and%20Conflicts.png)
