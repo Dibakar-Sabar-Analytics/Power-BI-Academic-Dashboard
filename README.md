@@ -13,6 +13,10 @@ This project explores the relationship between students' social media habits, ac
 - DAX
 - Data Visualization
 
+## 📁 Power BI Dashboard File
+
+[Download Power BI Dashboard (.pbix)](Power%20BI%20mini%20project.pbix)
+
 ## 📊 Dashboard Screenshots
 
 ### 1. Executive Overview
